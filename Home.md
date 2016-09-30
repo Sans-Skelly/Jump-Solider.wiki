@@ -1,1 +1,4 @@
-Welcome to the G-C-GAME wiki!
+### Hello, Coder!
+
+
+Go to the right and click on API Introduction!
