@@ -6,7 +6,7 @@ You must be wondering, "Hmmm, How does one code like the API states?"
 
 Well... I've decided to make this API Wiki documentation
 
-I'll be also including a quick, brief, java tutorial on how to if you do not know how to coude.
+I'll be also including a quick, brief, java tutorial on how to if you do not know how to code.
 
 
     //Such as
