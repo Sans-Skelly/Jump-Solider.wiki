@@ -42,6 +42,11 @@ As these are the main backgrounds types to choose from. If you want to add anoth
 
 You would need to define them as variables and initialize them across the code and packages.
 
-If you ever need help, # ANALYZE THE CODE!
+If you ever need help, 
+
+# ANALYZE THE CODE!
+
+
+(Go to Stacktracing once your done)
 
     
